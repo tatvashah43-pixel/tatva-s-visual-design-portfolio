@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tatva Shah | Portfolio</title>
+    <style>
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+/* Main Portfolio */
+
+.portfolio {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    background-color: black;
+    padding: 0 12px;
+}
+
+
+/* Navigation */
+
+header {
+    width: 100%;
+    height: 45px;
+    padding: 0 25px;
+}
+
+nav {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h3 {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+
+/* Hero Section */
+
+.hero {
+    width: 100%;
+    height: 650px;
+    position: relative;
+    overflow: hidden;
+    background-color: #111;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-title {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.hero-title span {
+    font-size: 20px;
+}
+
+.hero-title h1 {
+    color: #ed301d;
+    font-size: 75px;
+    line-height: 0.85;
+    font-weight: bold;
+}
+
+
+/* About Section */
+
+.about {
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 45px 10%;
+    border-bottom: 1px solid #333;
+}
+
+.about-image {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.about-content {
+    width: 55%;
+}
+
+.about-content button,
+.section-heading button {
+    background-color: #ed301d;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 18px 22px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+.about-content h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 450px;
+}
+
+
+/* Projects Section */
+
+.projects {
+    width: 100%;
+    padding: 30px 35px;
+}
+
+.section-heading {
+    text-align: center;
+    margin: 10px 0 35px;
+}
+
+
+/* Individual Project Layout */
+
+.project {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    margin-bottom: 35px;
+    min-height: 300px;
+}
+
+
+/* Project Images */
+
+.project-image {
+    width: 65%;
+    flex-shrink: 0;
+}
+
+.project-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+
+/* Project Text */
+
+.project-content {
+    width: 35%;
+    flex-shrink: 0;
+}
+
+.project-content h2 {
+    color: #ed301d;
+    font-size: 65px;
+    margin-bottom: 12px;
+}
+
+.project-content p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #dddddd;
+}
+/* Project 02 Alignment */
+
+.project-two {
+    display: grid;
+    grid-template-columns: 30% 65%;
+    gap: 5%;
+    align-items: center;
+
+    width: 100%;
+    padding: 0 3%;
+    margin: 35px 0;
+
+    min-height: auto;
+}
+
+.project-two .project-content {
+    width: 100%;
+    text-align: left;
+}
+
+.project-two .project-image {
+    width: 100%;
+    min-width: 0;
+}
+
+.project-two .project-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* Project 04 Alignment */
+
+.project-four {
+    display: grid;
+    grid-template-columns: 30% 65%;
+    gap: 5%;
+    align-items: center;
+
+    width: 100%;
+    padding: 0 3%;
+    margin: 35px 0;
+
+    min-height: auto;
+}
+
+.project-four .project-content {
+    width: 100%;
+    text-align: left;
+}
+
+.project-four .project-image {
+    width: 100%;
+    min-width: 0;
+}
+
+.project-four .project-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* Contact Section */
+
+.contact {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.contact img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* End */
+
+    
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .hero { height: 500px; }
+  .hero-title h1 { font-size: clamp(42px, 9vw, 75px); }
+  .about { gap: 30px; padding: 35px 6%; }
+  .project, .project-two, .project-four { gap: 24px; }
+  .project-content h2 { font-size: clamp(38px, 7vw, 65px); }
+}
+@media (max-width: 650px) {
+  .portfolio { padding: 0; }
+  header { padding: 0 16px; height: 54px; }
+  nav h3 { font-size: 11px; }
+  .nav-links { gap: 12px; }
+  .nav-links a { font-size: 9px; }
+  .hero { height: 420px; }
+  .hero-title { top: 32%; width: 90%; }
+  .hero-title span { font-size: 16px; }
+  .hero-title h1 { font-size: clamp(36px, 11vw, 58px); }
+  .about { flex-direction: column; min-height: auto; gap: 24px; padding: 32px 22px; }
+  .about-image, .about-content { width: 100%; }
+  .about-image img { max-width: 420px; margin: auto; }
+  .about-content p { max-width: none; }
+  .projects { padding: 28px 18px; }
+  .project, .project-two, .project-four { display: flex; flex-direction: column; align-items: stretch; padding: 0; margin: 28px 0; gap: 16px; }
+  .project-image, .project-content, .project-two .project-image, .project-two .project-content, .project-four .project-image, .project-four .project-content { width: 100%; }
+  .project-two .project-content, .project-four .project-content { order: 0; }
+  .project-content h2 { font-size: 44px; margin-bottom: 8px; }
+  .project-content p { font-size: 12px; }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <main class="portfolio">
+
+        <!-- Navigation -->
+        <header>
+            <nav>
+                <h3>PORTFOLIO</h3>
+
+                <div class="nav-links">
+                    <a href="#about">ABOUT ME</a>
+                    <a href="#projects">PROJECTS</a>
+                    <a href="#contact">CONTACT</a>
+                </div>
+            </nav>
+        </header>
+
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <img src="assets/P.png" alt="Portfolio background">
+
+            
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about" id="about">
+
+            <div class="about-image">
+                <img src="assets/MY.png" alt>
+            </div>
+
+            <div class="about-content">
+
+                <button>About Me</button>
+
+                <h2>Hello, I'm Tatva</h2>
+
+                <p>
+                    I am a design aspirant with a strong inclination towards visual storytelling and aesthetics. My work is driven by research, moodboarding, and a constant
+exploration of ideas to create meaningful and visually compelling outcomes.
+
+I am an ambitious and creative individual who can work both collaboratively and independently, always striving to bring clarity, authenticity, and intention into my work.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Selected Work -->
+        <section class="projects" id="projects">
+
+            <div class="section-heading">
+                <button>Selected Work</button>
+            </div>
+
+
+            <!-- Project 01 -->
+            <div class="project project-one">
+
+                <div class="project-image">
+                    <img src="assets/PORT 1Z.png" alt="Anime Fashion">
+                </div>
+
+                <div class="project-content">
+                    <h2>01.</h2>
+                    <p>
+                        The Rise of Anime Fashion
+                        <br><br>
+                        Blog Banner
+                    Designed a blog banner highlighting anime-inspired fashion through bold visuals and contemporary streetwear aesthetics.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Project 02 -->
+            <div class="project project-two">
+
+                <div class="project-content">
+                    <h2>02.</h2>
+                    <p>
+                        Subscription Design
+                        <br><br>
+                        A campaign-focused visual designed to communicate the promotional message with clarity and impact. The composition uses strong visual hierarchy, engaging imagery, and typography to capture attention while maintaining the brand’s identity.
+                    </p>
+                </div>
+
+                <div class="project-image">
+                    <img src="assets/PORT 4.png" alt="Subscription Design">
+                </div>
+
+            </div>
+
+
+            <!-- Project 03 -->
+            <div class="project project-three">
+
+                <div class="project-image">
+                    <img src="assets/PORT8.png" alt="Packaging Design">
+                </div>
+
+                <div class="project-content">
+                    <h2>03.</h2>
+                    <p>
+                        Packaging Design
+                        <br><br>
+                        Reimagined the packaging design for Dot & Key, focusing on visual hierarchy, brand consistency, and consumer engagement. The redesign introduces a refined aesthetic through thoughtful use of typography, color systems, and packaging elements while preserving the brand’s core identity..
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Project 04 -->
+            <div class="project project-four">
+
+                <div class="project-content">
+                    <h2>04.</h2>
+                    <p>
+                        Platforms
+                        <br><br>
+                        Designed a visually engaging editorial banner that translates the brand’s content into a clear and compelling visual narrative. The design combines bold typography, strong visual hierarchy, and carefully selected imagery to establish an engaging focal point and guide the viewer through the content. 
+                    </p>
+                </div>
+
+                <div class="project-image">
+                    <img src="assets/PORT6.png" alt="Platforms">
+                </div>
+
+            </div>
+
+
+            <!-- Project 05 -->
+            <div class="project project-five">
+
+                <div class="project-image">
+                    <img src="assets/PORT9.png" alt="Essential">
+                </div>
+
+                <div class="project-content">
+                    <h2>05.</h2>
+                    <p>
+                        Essential
+                        <br><br>
+                        Designed promotional graphics and website banners for Greencrest, focusing on bold typography, streetwear-inspired visuals, and a strong digital brand identity. Created engaging designs that aligned with the brand’s anime-inspired aesthetic and online presence.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Image -->
+        <section class="contact" id="contact">
+
+            <img src="assets/PORT18.png" alt="Work With Me">
+
+        </section>
+
+    </main>
+
+</body>
+</html>
